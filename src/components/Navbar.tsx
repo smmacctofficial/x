@@ -351,7 +351,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             <div className="pt-3 border-t border-slate-200 flex flex-col gap-2">
               <button
-                onClick={() => handlePageNav('#contact')}
+                onClick={() => handlePageNav('/contact')}
                 className="w-full flex items-center justify-center gap-1.5 py-2.5 bg-indigo-50 text-indigo-700 border border-indigo-200 rounded-xl text-xs font-bold"
               >
                 <Send className="w-3.5 h-3.5 text-indigo-600" />

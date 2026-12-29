@@ -92,7 +92,7 @@ export const bankServices: ServiceItem[] = [
         { label: 'Hold Protection', ourService: 'Pre-warmed with High Trust Metrics', cheapBots: 'Instant 180-day permanent limitation' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee & 24/7 Support', cheapBots: 'No support / Ghosted after payment' }
       ],
-      summary: `Order your Verified PayPal Account today from BuyMailAccounts.com. Contact us 24/7 on Telegram @SmmAcct or WhatsApp +1 (312) 678-0720.`
+      summary: `Order your Verified PayPal Account today from BuyMailAccounts.com. Contact us 24/7 on Telegram @SmmAcct or WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'PayPal User Agreement', url: 'https://www.paypal.com/us/legalhub/useragreement-full', authority: 'PayPal Legal', reason: 'Official terms and compliance rules for sending and receiving payments.' },
@@ -205,7 +205,7 @@ export const bankServices: ServiceItem[] = [
         { label: 'SSN & ID Verification', ourService: '100% Real USA Identity Verified', cheapBots: 'Unverified' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Get your Verified Cash App Account today from BuyMailAccounts.com. Contact our VIP support team 24/7 on Telegram @SmmAcct and WhatsApp +1 (312) 678-0720.`
+      summary: `Get your Verified Cash App Account today from BuyMailAccounts.com. Contact our VIP support team 24/7 on Telegram @SmmAcct and WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Cash App Official Help Center', url: 'https://cash.app/help', authority: 'Cash App Help', reason: 'Guide on sending limits, Bitcoin withdrawals, and Cash Card.' },
@@ -318,7 +318,7 @@ export const bankServices: ServiceItem[] = [
         { label: 'KYC Document Dossier', ourService: '100% Real ID Scans, SSN & Proof of Address', cheapBots: 'No documents provided' },
         { label: 'Replacement Policy', ourService: '48-Hour Full Replacement Guarantee', cheapBots: 'Zero support' }
       ],
-      summary: `Order your Verified Chase Bank Account from BuyMailAccounts.com. VIP support available 24/7 on Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order your Verified Chase Bank Account from BuyMailAccounts.com. VIP support available 24/7 on Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'JPMorgan Chase Online Banking Portal', url: 'https://www.chase.com/', authority: 'Chase Official', reason: 'Official Chase online banking portal and account management.' },
@@ -427,7 +427,7 @@ export const bankServices: ServiceItem[] = [
         { label: 'Entity Documents', ourService: 'Complete LLC / EIN Dossier Included', cheapBots: 'No documents' },
         { label: 'Warranty & Support', ourService: '48-Hour Full Replacement Guarantee', cheapBots: 'Zero warranty' }
       ],
-      summary: `Order Verified Relay Bank Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Verified Relay Bank Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Relay Financial Official Portal', url: 'https://relayfi.com/', authority: 'Relay Financial', reason: 'Official business banking platform overview and features.' },
@@ -533,7 +533,7 @@ export const bankServices: ServiceItem[] = [
         { label: 'Fiat Bank Deposits', ourService: 'USD, EUR, GBP Active', cheapBots: 'Disabled' },
         { label: 'Warranty & Support', ourService: '48-Hour Full Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Verified Kraken Accounts from BuyMailAccounts.com today. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Verified Kraken Accounts from BuyMailAccounts.com today. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Kraken Verification Tiers & Limits', url: 'https://support.kraken.com/hc/en-us/articles/360001395743', authority: 'Kraken Support', reason: 'Official overview of Intermediate and Pro verification tiers.' },
@@ -638,7 +638,7 @@ export const bankServices: ServiceItem[] = [
         { label: 'Apple Pay Support', ourService: '100% Compatible & Bindable', cheapBots: 'Blocked / Region Locked' },
         { label: 'Support & Warranty', ourService: '48-Hour Replacement Guarantee', cheapBots: 'Zero support' }
       ],
-      summary: `Order Verified RedotPay Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Verified RedotPay Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'RedotPay Official Platform', url: 'https://www.redotpay.com/', authority: 'RedotPay Official', reason: 'Official crypto card payment platform and features.' },

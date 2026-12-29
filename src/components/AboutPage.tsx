@@ -27,7 +27,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigateHome, onSelectCa
     '@type': 'AboutPage',
     name: 'About BuyMailAccounts.com - Enterprise Digital Asset Infrastructure',
     description: 'Learn about BuyMailAccounts.com, our manual account verification protocols, real SIM PVA networks, and commitment to deliverability and security.',
-    url: 'https://buymailaccounts.com/#about',
+    url: 'https://buymailaccounts.com/about',
     mainEntity: {
       '@type': 'Organization',
       name: 'BuyMailAccounts.com',
@@ -50,7 +50,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigateHome, onSelectCa
       <SeoHead
         title="About Us | BuyMailAccounts.com - Verified Email, GitHub & Bank Accounts Provider"
         description="Learn about BuyMailAccounts.com: the trusted provider of aged USA Gmails, developer GitHub accounts, and KYC-verified banking credentials with 48-hour warranty."
-        canonicalUrl="https://buymailaccounts.com/#about"
+        canonicalUrl="https://buymailaccounts.com/about"
         keywords={[
           'about buymailaccounts',
           'trusted gmail provider',

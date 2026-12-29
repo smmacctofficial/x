@@ -94,7 +94,7 @@ export const githubServices: ServiceItem[] = [
         { label: 'Delivery Time', ourService: '10 - 20 Minutes Instant Delivery', cheapBots: 'Hours or Manual Review Delays' },
         { label: 'Support & Warranty', ourService: '48-Hour Replacement Guarantee & 24/7 Live Chat', cheapBots: 'Zero warranty / Automated script replies' }
       ],
-      summary: `Order New GitHub Accounts from BuyMailAccounts.com. Fast delivery and 24/7 dedicated support via Telegram @SmmAcct and WhatsApp +1 (312) 678-0720.`
+      summary: `Order New GitHub Accounts from BuyMailAccounts.com. Fast delivery and 24/7 dedicated support via Telegram @SmmAcct and WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'GitHub Documentation - Managing Personal Access Tokens', url: 'https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens', authority: 'GitHub Docs', reason: 'Official guide on creating fine-grained and classic personal access tokens.' },
@@ -209,7 +209,7 @@ export const githubServices: ServiceItem[] = [
         { label: 'Full Email Included', ourService: 'Yes (Original Domain Access)', cheapBots: 'Temporary / Disposable' },
         { label: 'Replacement Warranty', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No guarantee' }
       ],
-      summary: `Secure your Aged GitHub Account from BuyMailAccounts.com today. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Secure your Aged GitHub Account from BuyMailAccounts.com today. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Gitcoin Passport Documentation', url: 'https://docs.passport.gitcoin.co/', authority: 'Gitcoin Passport', reason: 'Guide on developer reputation stamps and Sybil defense.' },
@@ -316,7 +316,7 @@ export const githubServices: ServiceItem[] = [
         { label: 'Developer Trust Score', ourService: 'High Authority Developer Standing', cheapBots: 'Identified as Inactive Bot' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Get your Active GitHub Account from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Get your Active GitHub Account from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'GitHub Public Profile Customization', url: 'https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile', authority: 'GitHub Docs', reason: 'Guide on configuring profile READMEs, pins, and contributions.' }
@@ -419,7 +419,7 @@ export const githubServices: ServiceItem[] = [
         { label: 'Social Proof Impact', ourService: 'Immediate Open-Source Clout', cheapBots: 'Ignored by Recruiters & Investors' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Command respect in the tech community today with Follower-Packed GitHub Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Command respect in the tech community today with Follower-Packed GitHub Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'GitHub Open Source Guides', url: 'https://opensource.guide/', authority: 'GitHub Guides', reason: 'Best practices for growing and maintaining open-source communities.' }
@@ -521,7 +521,7 @@ export const githubServices: ServiceItem[] = [
         { label: 'Package Publishing', ourService: 'Fully Enabled for NPM / GHCR', cheapBots: 'Restricted' },
         { label: 'Support & Warranty', ourService: '48-Hour Replacement Guarantee', cheapBots: 'Zero Support' }
       ],
-      summary: `Order Developer GitHub Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Developer GitHub Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'GitHub Packages Documentation', url: 'https://docs.github.com/en/packages', authority: 'GitHub Docs', reason: 'Publishing and managing Docker images and npm packages.' }
@@ -623,7 +623,7 @@ export const githubServices: ServiceItem[] = [
         { label: 'Git Tree Authenticity', ourService: 'Valid Timestamps & Commit Hashes', cheapBots: 'Fails Git History Validation' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Upgrade your developer standing today with GitHub Accounts with Commits from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Upgrade your developer standing today with GitHub Accounts with Commits from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'GitHub Managing Contribution Graphs', url: 'https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile', authority: 'GitHub Docs', reason: 'Guide to how GitHub counts commits and displays heatmaps.' }
@@ -725,7 +725,7 @@ export const githubServices: ServiceItem[] = [
         { label: 'Sybil Resistance Score', ourService: 'Maximum Possible Score Tier', cheapBots: 'Zero Sybil Value' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Secure your Vintage Old GitHub Account from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Secure your Vintage Old GitHub Account from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'GitHub Security Best Practices', url: 'https://docs.github.com/en/authentication/keeping-your-account-and-data-secure', authority: 'GitHub Security', reason: 'Official security hardening guide for GitHub accounts.' }

@@ -56,7 +56,19 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
 
         {/* Title */}
         <h3 className="text-base sm:text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors line-clamp-1 mb-1.5">
-          {service.title}
+          <a
+            href={`/service/${service.slug}`}
+            onClick={(e) => {
+              e.stopPropagation();
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                e.preventDefault();
+                onSelectService(service.id);
+              }
+            }}
+            className="hover:underline"
+          >
+            {service.title}
+          </a>
         </h3>
 
         {/* Short Tagline / Hook */}
@@ -143,16 +155,21 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
               )}
             </button>
 
-            <button
+            <a
+              href={`/service/${service.slug}`}
               onClick={(e) => {
                 e.stopPropagation();
-                onSelectService(service.id);
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  onSelectService(service.id);
+                }
               }}
-              className="p-2 text-slate-500 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-xl transition-colors cursor-pointer"
+              className="p-2 text-slate-500 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-xl transition-colors cursor-pointer inline-flex items-center justify-center"
               title="View full details and SEO guide"
+              aria-label={`View details for ${service.title}`}
             >
               <ArrowRight className="w-4 h-4" />
-            </button>
+            </a>
           </div>
         </div>
       </div>

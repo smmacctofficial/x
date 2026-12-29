@@ -31,6 +31,8 @@ import { SITE_CONFIG } from '../data/siteConfig';
 import { getServiceByIdOrSlug } from '../data/servicesData';
 import { BrandIcon } from './BrandIcon';
 import { ServiceCard } from './ServiceCard';
+import { SeoHead } from './SeoHead';
+import { buildServiceSeoTitle, mergeServiceKeywords, truncateMetaDescription } from '../utils/seoUtils';
 
 interface ServiceDetailPageProps {
   service: ServiceItem;
@@ -86,6 +88,10 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
   );
   const whatsappDirectLink = `https://wa.me/${SITE_CONFIG.whatsappCleanNumber}?text=${whatsappOrderMsg}`;
 
+  const mergedKeywords = mergeServiceKeywords(service);
+  const seoTitle = buildServiceSeoTitle(service);
+  const seoDescription = truncateMetaDescription(service.seoDescription);
+
   // JSON-LD Schema for rich snippet SEO
   const jsonLdSchema = {
     '@context': 'https://schema.org',
@@ -93,8 +99,9 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
       {
         '@type': 'Product',
         name: service.title,
-        description: service.seoDescription,
+        description: seoDescription,
         category: service.categoryName,
+        keywords: mergedKeywords.join(', '),
         brand: {
           '@type': 'Brand',
           name: 'BuyMailAccounts.com',
@@ -154,10 +161,13 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
 
   return (
     <div className="min-h-screen bg-slate-50/50 text-slate-900 pb-20">
-      {/* Inject Structured Data Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdSchema) }}
+      <SeoHead
+        title={seoTitle}
+        description={seoDescription}
+        keywords={mergedKeywords}
+        canonicalUrl={`https://buymailaccounts.com/service/${service.slug}`}
+        ogType="product"
+        schemaJson={jsonLdSchema}
       />
 
       {/* Toast Notification */}
@@ -715,13 +725,19 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 const rel = getServiceByIdOrSlug(relId);
                 if (!rel) return null;
                 return (
-                  <button
+                  <a
                     key={rel.id}
-                    onClick={() => onSelectService(rel.id)}
-                    className="px-3 py-1.5 rounded-lg bg-white border border-indigo-200 text-indigo-700 hover:bg-indigo-600 hover:text-white transition-all text-xs font-semibold shadow-2xs cursor-pointer"
+                    href={`/service/${rel.slug}`}
+                    onClick={(e) => {
+                      if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                        e.preventDefault();
+                        onSelectService(rel.id);
+                      }
+                    }}
+                    className="px-3 py-1.5 rounded-lg bg-white border border-indigo-200 text-indigo-700 hover:bg-indigo-600 hover:text-white transition-all text-xs font-semibold shadow-2xs cursor-pointer inline-block"
                   >
                     &rarr; {rel.title} (${rel.startingPrice})
-                  </button>
+                  </a>
                 );
               })}
             </div>

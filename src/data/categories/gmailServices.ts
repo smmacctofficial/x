@@ -103,7 +103,7 @@ export const gmailServices: ServiceItem[] = [
         { label: 'Account Longevity', ourService: 'Permanent & High Survival Rate (>99%)', cheapBots: 'Disabled within 24-48 hours' },
         { label: 'Support & Warranty', ourService: '48H Replacement & 24/7 Live Telegram/WhatsApp', cheapBots: 'No warranty, no support, no refunds' }
       ],
-      summary: `Order your USA Gmail accounts today from BuyMailAccounts.com and experience rock-solid deliverability, instant delivery, and 24/7 customer service through Telegram @SmmAcct and WhatsApp +1 (312) 678-0720.`
+      summary: `Order your USA Gmail accounts today from BuyMailAccounts.com and experience rock-solid deliverability, instant delivery, and 24/7 customer service through Telegram @SmmAcct and WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Google Email Sender Guidelines', url: 'https://support.google.com/mail/answer/81126', authority: 'Google Support', reason: 'Official guidelines on SPF, DKIM, and DMARC authentication requirements.' },
@@ -114,7 +114,7 @@ export const gmailServices: ServiceItem[] = [
       { question: 'What format will I receive my USA Gmail accounts in?', answer: 'You will receive your accounts in standard text/CSV format: EmailAddress:Password:RecoveryEmail. If 2FA or cookies are included, secret keys or JSON tokens will be provided alongside.' },
       { question: 'Are these accounts verified with real US phone numbers?', answer: 'Yes! All our USA Gmail accounts are phone-verified (PVA) using physical US telecom carrier SIMs (T-Mobile, Verizon, AT&T), not cheap virtual VoIP numbers that get banned.' },
       { question: 'How quickly will I receive my order after payment?', answer: 'Delivery is typically completed within 10 to 30 minutes after your crypto transaction is confirmed on-chain. Large bulk orders (100+ accounts) are usually delivered within 1 to 2 hours.' },
-      { question: 'What is your replacement policy if an account does not work?', answer: 'We offer a strict 48-Hour Replacement Guarantee. If any account has an invalid password or login issue upon delivery, contact us on Telegram (@SmmAcct) or WhatsApp (+1 312 678-0720) for an instant replacement.' },
+      { question: 'What is your replacement policy if an account does not work?', answer: 'We offer a strict 48-Hour Replacement Guarantee. If any account has an invalid password or login issue upon delivery, contact us on Telegram (@SmmAcct) or WhatsApp (+1 (413) 490-6194) for an instant replacement.' },
       { question: 'Can I use these accounts for Google Ads and YouTube?', answer: 'Yes, our USA accounts are fully compatible with Google Ads, YouTube channel creation, Google Play, Google Cloud Console, and third-party SaaS tools.' },
       { question: 'Do I need a US proxy to log into these accounts?', answer: 'While you can login with standard broadband, we strongly recommend using a clean US residential proxy or anti-detect browser (such as AdsPower, Dolphin{anty}, or GoLogin) for maximum safety and longevity.' },
       { question: 'Can I change the password and recovery email after receiving them?', answer: 'Yes, absolutely. You have 100% full administrative ownership and can update passwords, recovery emails, phone numbers, and security questions immediately.' },
@@ -224,7 +224,7 @@ export const gmailServices: ServiceItem[] = [
         { label: 'Ban Resistance', ourService: 'High Survival Rate across all platforms', cheapBots: 'High initial ban rate (>60%)' },
         { label: 'Customer Warranty', ourService: '48-Hour Free Replacement Guarantee', cheapBots: 'No replacement warranty' }
       ],
-      summary: `Get authentic PVA Gmail accounts from BuyMailAccounts.com. Fast delivery and 24/7 dedicated support via Telegram @SmmAcct and WhatsApp +1 (312) 678-0720.`
+      summary: `Get authentic PVA Gmail accounts from BuyMailAccounts.com. Fast delivery and 24/7 dedicated support via Telegram @SmmAcct and WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Google Account Security Checkup', url: 'https://myaccount.google.com/security-checkup', authority: 'Google Security', reason: 'Audit account recovery options and active login sessions.' },
@@ -342,7 +342,7 @@ export const gmailServices: ServiceItem[] = [
         { label: 'Spam Folder Rate', ourService: '<2% Spam Rate with Proper Warmup', cheapBots: '>80% Immediate Spam Folder Placement' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No Support / Disposable' }
       ],
-      summary: `Secure your Aged Mix Country Gmail accounts now from BuyMailAccounts.com. Instant delivery with 24/7 priority customer service via Telegram @SmmAcct and WhatsApp +1 (312) 678-0720.`
+      summary: `Secure your Aged Mix Country Gmail accounts now from BuyMailAccounts.com. Instant delivery with 24/7 priority customer service via Telegram @SmmAcct and WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Google Mail Deliverability Best Practices', url: 'https://support.google.com/a/answer/81126', authority: 'Google Workspace', reason: 'Email deliverability and reputation scoring guidelines.' },
@@ -358,7 +358,7 @@ export const gmailServices: ServiceItem[] = [
       { question: 'How quickly will I receive my accounts?', answer: 'Orders are delivered in 10 to 30 minutes after crypto payment verification.' },
       { question: 'Can I change the password upon receipt?', answer: 'Yes, you have full ownership and can change passwords and recovery details immediately.' },
       { question: 'What is the format of delivered credentials?', answer: 'Delivered as Email:Password:RecoveryEmail for immediate import.' },
-      { question: 'How can I get live support?', answer: 'You can contact our live support 24/7 on Telegram @SmmAcct or WhatsApp +1 (312) 678-0720.' }
+      { question: 'How can I get live support?', answer: 'You can contact our live support 24/7 on Telegram @SmmAcct or WhatsApp +1 (413) 490-6194.' }
     ],
     relatedServiceIds: [
       'buy-usa-gmail-accounts',
@@ -462,7 +462,7 @@ export const gmailServices: ServiceItem[] = [
         { label: 'Historical Trust', ourService: '1 - 3+ Years Aged with Cookies', cheapBots: 'Fresh Bot Accounts (0 Trust)' },
         { label: 'Replacement Policy', ourService: '48-Hour Full Replacement Guarantee', cheapBots: 'No refunds once delivered' }
       ],
-      summary: `Accelerate your advertising campaigns today with Aged Google Ads Gmail Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Accelerate your advertising campaigns today with Aged Google Ads Gmail Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Google Advertising Policies Help', url: 'https://support.google.com/adspolicy/answer/6008942', authority: 'Google Ads Help', reason: 'Official guidelines on circumventing systems and advertising standards.' },
@@ -581,7 +581,7 @@ export const gmailServices: ServiceItem[] = [
         { label: 'Platform Compatibility', ourService: 'Google Maps, Trustpilot, Sitejabber, Yelp', cheapBots: 'Banned instantly on major platforms' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Elevate your business ratings today with Aged Review Gmail Accounts from BuyMailAccounts.com. 24/7 support on Telegram @SmmAcct and WhatsApp +1 (312) 678-0720.`
+      summary: `Elevate your business ratings today with Aged Review Gmail Accounts from BuyMailAccounts.com. 24/7 support on Telegram @SmmAcct and WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Google Maps User Contributed Content Policy', url: 'https://support.google.com/contributionpolicy/answer/7400115', authority: 'Google Maps Support', reason: 'Official policies on customer reviews and prohibited content.' },
@@ -698,7 +698,7 @@ export const gmailServices: ServiceItem[] = [
         { label: 'Delivery Time', ourService: '5 - 15 Minutes Express', cheapBots: 'Hours or Days' },
         { label: 'Support & Warranty', ourService: '48-Hour Replacement Guarantee', cheapBots: 'Zero Support' }
       ],
-      summary: `Order New Fresh Gmail Accounts today from BuyMailAccounts.com. Unmatched value and 24/7 dedicated support via Telegram @SmmAcct and WhatsApp +1 (312) 678-0720.`
+      summary: `Order New Fresh Gmail Accounts today from BuyMailAccounts.com. Unmatched value and 24/7 dedicated support via Telegram @SmmAcct and WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Google Account Help Center', url: 'https://support.google.com/accounts', authority: 'Google Support', reason: 'Official troubleshooting for Google login and recovery.' },
@@ -714,7 +714,7 @@ export const gmailServices: ServiceItem[] = [
       { question: 'Can I change passwords after purchasing?', answer: 'Yes, you receive 100% full administrative control to modify passwords and settings.' },
       { question: 'Which payment methods can I use?', answer: 'Bitcoin, Litecoin, Ethereum, USDT TRC20, and Solana.' },
       { question: 'Can I use these for gaming and mobile apps?', answer: 'Yes, they are compatible with Google Play, Steam, Epic Games, Discord, and mobile gaming rerolls.' },
-      { question: 'How can I contact live support?', answer: 'Contact us anytime via Telegram @SmmAcct or WhatsApp +1 (312) 678-0720.' }
+      { question: 'How can I contact live support?', answer: 'Contact us anytime via Telegram @SmmAcct or WhatsApp +1 (413) 490-6194.' }
     ],
     relatedServiceIds: [
       'buy-pva-gmail-accounts',

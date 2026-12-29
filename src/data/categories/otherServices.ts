@@ -79,7 +79,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'IMAP / SMTP Access', ourService: '100% Pre-Enabled', cheapBots: 'Blocked / Disabled' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'Zero support' }
       ],
-      summary: `Order Outlook Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Outlook Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Microsoft Support - POP, IMAP, and SMTP settings for Outlook.com', url: 'https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-for-outlook-com-d088b986-291d-42b8-9564-9c414e2aa040', authority: 'Microsoft Support', reason: 'Official configuration settings for email clients.' }
@@ -169,7 +169,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Spam Filter Trust', ourService: 'High Legacy Domain Weight', cheapBots: 'Instantly blacklisted' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Hotmail Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Hotmail Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Microsoft Account Security Overview', url: 'https://support.microsoft.com/en-us/account-billing/help-protect-your-microsoft-account-8b7a6951-b847-4951-a9f4-279fb1457ff5', authority: 'Microsoft Support', reason: 'Security practices for Microsoft email accounts.' }
@@ -266,7 +266,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'SMS & Voice Calls', ourService: 'Full Two-Way SMS and VoIP Calls', cheapBots: 'Receive-only / Discarded in 10 mins' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Google Voice Numbers from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Google Voice Numbers from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Google Voice Help Center', url: 'https://support.google.com/voice', authority: 'Google Voice Support', reason: 'Official documentation for sending messages and making calls.' }
@@ -348,7 +348,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Calling & SMS', ourService: 'Unlimited North America Calling/SMS', cheapBots: 'Blocked' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order TextNow Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order TextNow Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'TextNow Help Center', url: 'https://help.textnow.com/', authority: 'TextNow Help', reason: 'Official support articles on calling and texting.' }
@@ -443,7 +443,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Webmail Access', ourService: 'Direct Webmail Inbox Included', cheapBots: 'No inbox / Dead link' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Edu Mail Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Edu Mail Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'GitHub Student Developer Pack', url: 'https://education.github.com/pack', authority: 'GitHub Education', reason: 'Official repository of student developer perks and free software.' },
@@ -524,7 +524,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Premium Option', ourService: '$25 1-Month Premium Subscription', cheapBots: 'Not available' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Talkatone Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Talkatone Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Talkatone Support Portal', url: 'https://talkatone.zendesk.com/', authority: 'Talkatone Support', reason: 'Official FAQs on Talkatone features and burner protection.' }
@@ -599,7 +599,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Standard Price', ourService: '$7 per Account', cheapBots: '$5 (Banned immediately)' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order TextPlus Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order TextPlus Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'TextPlus Official Support', url: 'https://support.textplus.com/', authority: 'TextPlus Support', reason: 'Official support center and user guides.' }
@@ -692,7 +692,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Cookie & 2FA Key', ourService: 'Full JSON Cookies + 2FA Secret Key Included', cheapBots: 'Password only (Triggers Checkpoint)' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'Zero warranty' }
       ],
-      summary: `Order Facebook Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Facebook Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Meta Business Help Center', url: 'https://www.facebook.com/business/help', authority: 'Meta Business', reason: 'Official guidelines for Facebook Ads and Business Manager.' }
@@ -781,7 +781,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Action Block Resistance', ourService: 'Aged Profiles with High Trust Rank', cheapBots: 'Action blocked after 2 DMs' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Instagram Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Instagram Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Instagram Help Center', url: 'https://help.instagram.com/', authority: 'Instagram Help', reason: 'Official community guidelines and account safety tips.' }
@@ -872,7 +872,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Followers Option', ourService: '2,000 Real Followers Available ($50)', cheapBots: 'Empty 0 follower bot' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Twitter/X Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Twitter/X Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'X Help Center', url: 'https://help.twitter.com/', authority: 'X Support', reason: 'Official rules and policies on automation and account security.' }
@@ -967,7 +967,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Connection Network', ourService: '100+ to 500+ Real Professional Connections', cheapBots: '0 Connections' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order LinkedIn Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order LinkedIn Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'LinkedIn Verification Help', url: 'https://www.linkedin.com/help/linkedin/answer/a1359065', authority: 'LinkedIn Help', reason: 'Information on identity verification badges and trusted profiles.' }
@@ -1054,7 +1054,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Account Age', ourService: '1 to 3+ Years Aged Profile', cheapBots: 'Fresh Bot Profile' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Yelp Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Yelp Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Yelp Recommendation Software FAQ', url: 'https://www.yelp-support.com/article/What-is-Yelp-s-recommendation-software', authority: 'Yelp Support', reason: 'Official explanation of how Yelp evaluates and recommends reviews.' }
@@ -1140,7 +1140,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Email Control', ourService: 'Full Original Email Included', cheapBots: 'No email access' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Trustpilot Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Trustpilot Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Trustpilot Fraud & Quality Systems', url: 'https://support.trustpilot.com/hc/en-us/articles/205026958', authority: 'Trustpilot Support', reason: 'Official guidelines on review authenticity.' }
@@ -1232,14 +1232,14 @@ export const otherServices: ServiceItem[] = [
         { label: 'Permanent 1-Year Tier', ourService: 'Guaranteed 1-Year Retention ($55)', cheapBots: 'Recycled within 7 days' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order WhatsApp Numbers from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order WhatsApp Numbers from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'WhatsApp Help Center', url: 'https://faq.whatsapp.com/', authority: 'WhatsApp Support', reason: 'Official instructions on account registration and two-step verification.' }
     ],
     faqs: [
       { question: 'What is the pricing for WhatsApp numbers?', answer: 'USA WhatsApp is $8, UK WhatsApp is $10, and 1 Year Permanent Number is $55.' },
-      { question: 'How do I receive the registration OTP code?', answer: 'After placing your order, our live support agent on Telegram (@SmmAcct) or WhatsApp (+1 312 678-0720) sends you the real-time 6-digit code instantly.' },
+      { question: 'How do I receive the registration OTP code?', answer: 'After placing your order, our live support agent on Telegram (@SmmAcct) or WhatsApp (+1 (413) 490-6194) sends you the real-time 6-digit code instantly.' },
       { question: 'Can I use this for WhatsApp Business?', answer: 'Yes! The numbers work seamlessly with both standard WhatsApp and WhatsApp Business.' },
       { question: 'How fast is delivery?', answer: 'Delivered in 10 to 25 minutes.' },
       { question: 'What is the replacement guarantee?', answer: 'We offer an unconditional 48-hour replacement warranty.' },
@@ -1319,7 +1319,7 @@ export const otherServices: ServiceItem[] = [
         { label: 'Flood Wait Immunity', ourService: 'Aged Account High Trust ($15)', cheapBots: 'Muted by @SpamBot immediately' },
         { label: 'Warranty & Support', ourService: '48-Hour Replacement Guarantee', cheapBots: 'No warranty' }
       ],
-      summary: `Order Telegram Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (312) 678-0720.`
+      summary: `Order Telegram Accounts from BuyMailAccounts.com. Telegram @SmmAcct & WhatsApp +1 (413) 490-6194.`
     },
     externalLinks: [
       { title: 'Telegram FAQ', url: 'https://telegram.org/faq', authority: 'Telegram Official', reason: 'Official guide on two-step verification, spam bot rules, and account privacy.' }

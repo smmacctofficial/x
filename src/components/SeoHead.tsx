@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { SITE_CONFIG } from '../data/siteConfig';
+import { truncateMetaDescription } from '../utils/seoUtils';
 
 export interface SeoHeadProps {
   title: string;
@@ -8,6 +8,7 @@ export interface SeoHeadProps {
   canonicalUrl: string;
   ogType?: 'website' | 'article' | 'product';
   ogImage?: string;
+  robots?: string;
   schemaJson?: object | object[];
 }
 
@@ -18,9 +19,12 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
   canonicalUrl,
   ogType = 'website',
   ogImage = 'https://buymailaccounts.com/og-banner.png',
+  robots = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
   schemaJson,
 }) => {
   useEffect(() => {
+    const cleanDescription = truncateMetaDescription(description);
+
     // 1. Update Document Title
     document.title = title;
 
@@ -41,12 +45,13 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
     };
 
     // 2. Set Standard Meta Tags
-    setMetaTag('description', description);
+    setMetaTag('description', cleanDescription);
     if (keywords.length > 0) {
       setMetaTag('keywords', keywords.join(', '));
     }
     setMetaTag('author', 'BuyMailAccounts.com');
-    setMetaTag('robots', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+    setMetaTag('robots', robots);
+    setMetaTag('googlebot', robots);
 
     // 3. Set Canonical Link
     let canonicalEl = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
@@ -59,17 +64,19 @@ export const SeoHead: React.FC<SeoHeadProps> = ({
 
     // 4. Open Graph Tags
     setMetaTag('og:title', title, true);
-    setMetaTag('og:description', description, true);
+    setMetaTag('og:description', cleanDescription, true);
     setMetaTag('og:url', canonicalUrl, true);
     setMetaTag('og:type', ogType, true);
     setMetaTag('og:image', ogImage, true);
+    setMetaTag('og:image:alt', title, true);
     setMetaTag('og:site_name', 'BuyMailAccounts.com', true);
     setMetaTag('og:locale', 'en_US', true);
 
     // 5. Twitter Card Tags
     setMetaTag('twitter:card', 'summary_large_image');
+    setMetaTag('twitter:url', canonicalUrl);
     setMetaTag('twitter:title', title);
-    setMetaTag('twitter:description', description);
+    setMetaTag('twitter:description', cleanDescription);
     setMetaTag('twitter:image', ogImage);
 
     // 6. JSON-LD Schema Injection

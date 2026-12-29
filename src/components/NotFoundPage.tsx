@@ -27,6 +27,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({
         title="404 - Page Not Found | BuyMailAccounts.com"
         description="The requested page could not be found. Explore our 35+ verified USA Gmail, GitHub, banking, and social media accounts catalog."
         canonicalUrl="https://buymailaccounts.com/404"
+        robots="noindex, nofollow"
       />
 
       <div className="max-w-2xl w-full bg-white rounded-3xl border border-slate-200 p-8 sm:p-12 text-center space-y-8 shadow-xl">

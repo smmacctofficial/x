@@ -61,7 +61,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
       },
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': `https://buymailaccounts.com/#blog/${currentPost.slug}`
+        '@id': `https://buymailaccounts.com/blog/${currentPost.slug}`
       }
     };
 
@@ -79,13 +79,13 @@ export const BlogPage: React.FC<BlogPageProps> = ({
           '@type': 'ListItem',
           position: 2,
           name: 'Blog',
-          item: 'https://buymailaccounts.com/#blog'
+          item: 'https://buymailaccounts.com/blog'
         },
         {
           '@type': 'ListItem',
           position: 3,
           name: currentPost.title,
-          item: `https://buymailaccounts.com/#blog/${currentPost.slug}`
+          item: `https://buymailaccounts.com/blog/${currentPost.slug}`
         }
       ]
     };
@@ -104,7 +104,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
           title={`${currentPost.seoTitle} | BuyMailAccounts.com`}
           description={currentPost.metaDescription}
           keywords={[currentPost.primaryKeyword, ...currentPost.secondaryKeywords]}
-          canonicalUrl={`https://buymailaccounts.com/#blog/${currentPost.slug}`}
+          canonicalUrl={`https://buymailaccounts.com/blog/${currentPost.slug}`}
           ogType="article"
           schemaJson={[articleSchema, breadcrumbSchema]}
         />
@@ -283,13 +283,13 @@ export const BlogPage: React.FC<BlogPageProps> = ({
     '@type': 'Blog',
     name: 'BuyMailAccounts.com Digital Deliverability & Account Security Blog',
     description: 'Expert tutorials and guides on email warmup, antidetect browsers, developer GitHub workflows, and PVA infrastructure.',
-    url: 'https://buymailaccounts.com/#blog',
+    url: 'https://buymailaccounts.com/blog',
     blogPost: blogPosts.map((p) => ({
       '@type': 'BlogPosting',
       headline: p.title,
       description: p.metaDescription,
       datePublished: p.publishedDate,
-      url: `https://buymailaccounts.com/#blog/${p.slug}`
+      url: `https://buymailaccounts.com/blog/${p.slug}`
     }))
   };
 
@@ -298,7 +298,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
       <SeoHead
         title="Knowledge Hub & Deliverability Blog | BuyMailAccounts.com"
         description="Comprehensive guides, tutorials, and best practices on warming up aged Gmail accounts, anti-detect browser setup, residential proxies, and GitHub commit history."
-        canonicalUrl="https://buymailaccounts.com/#blog"
+        canonicalUrl="https://buymailaccounts.com/blog"
         keywords={[
           'email deliverability blog',
           'aged gmail warmup guide',

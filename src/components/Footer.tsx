@@ -165,206 +165,200 @@ export const Footer: React.FC<FooterProps> = ({
             </h4>
             <ul className="space-y-2 text-xs font-medium">
               <li>
-                <button
-                  onClick={() => handleNav('/faq')}
+                <a
+                  href="/faq"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      handleNav('/faq');
+                    }
+                  }}
                   className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer flex items-center gap-1.5"
                 >
                   <HelpCircle className="w-3 h-3 text-slate-400" />
                   <span>Knowledge Base &amp; FAQ</span>
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => handleNav('/blog')}
+                <a
+                  href="/blog"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      handleNav('/blog');
+                    }
+                  }}
                   className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer flex items-center gap-1.5"
                 >
                   <BookOpen className="w-3 h-3 text-slate-400" />
                   <span>Deliverability &amp; SEO Blog</span>
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => handleNav('/about')}
+                <a
+                  href="/about"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      handleNav('/about');
+                    }
+                  }}
                   className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer flex items-center gap-1.5"
                 >
                   <ShieldCheck className="w-3 h-3 text-slate-400" />
                   <span>About Us &amp; Infrastructure</span>
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => handleNav('/contact')}
+                <a
+                  href="/contact"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      handleNav('/contact');
+                    }
+                  }}
                   className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer flex items-center gap-1.5"
                 >
                   <Send className="w-3 h-3 text-slate-400" />
                   <span>Contact 24/7 Support Desk</span>
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => handleNav('/refund-policy')}
+                <a
+                  href="/refund-policy"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      handleNav('/refund-policy');
+                    }
+                  }}
                   className="text-emerald-700 hover:text-emerald-800 font-bold transition-colors text-left cursor-pointer flex items-center gap-1.5"
                 >
                   <RefreshCw className="w-3 h-3 text-emerald-600" />
                   <span>48-Hour Replacement Policy</span>
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => handleNav('/privacy-policy')}
+                <a
+                  href="/privacy-policy"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      handleNav('/privacy-policy');
+                    }
+                  }}
                   className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer flex items-center gap-1.5"
                 >
                   <Lock className="w-3 h-3 text-slate-400" />
                   <span>Privacy Policy (GDPR)</span>
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => handleNav('/terms')}
+                <a
+                  href="/terms"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      handleNav('/terms');
+                    }
+                  }}
                   className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer flex items-center gap-1.5"
                 >
                   <FileText className="w-3 h-3 text-slate-400" />
                   <span>Terms of Service</span>
-                </button>
+                </a>
               </li>
             </ul>
           </div>
 
           {/* Column 2: Top Email & GitHub Accounts */}
           <div className="space-y-3">
-            <h4
-              onClick={() => onSelectCategory('gmail')}
-              className="text-sm font-bold text-slate-900 uppercase tracking-wider cursor-pointer hover:text-indigo-600 transition-colors flex items-center gap-1.5"
-            >
-              <BrandIcon name="gmail" className="w-4 h-4" />
-              <span>Email &amp; GitHub</span>
+            <h4 className="text-sm font-bold text-slate-900 uppercase tracking-wider">
+              <a
+                href="/category/gmail"
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    onSelectCategory('gmail');
+                  }
+                }}
+                className="hover:text-indigo-600 transition-colors flex items-center gap-1.5"
+              >
+                <BrandIcon name="gmail" className="w-4 h-4" />
+                <span>Email &amp; GitHub</span>
+              </a>
             </h4>
             <ul className="space-y-2 text-xs font-medium">
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-usa-gmail-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Buy USA Gmail Accounts
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-pva-gmail-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Buy PVA Gmail Accounts
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-aged-gmail-accounts-for-google-ads')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Aged Gmail For Google Ads
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-new-github-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Buy New GitHub Accounts
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-aged-github-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Buy Aged GitHub Accounts
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-github-account-with-commits')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  GitHub with Commits
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-github-account-with-followers')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  GitHub with Followers
-                </button>
-              </li>
+              {[
+                ['buy-usa-gmail-accounts', 'Buy USA Gmail Accounts'],
+                ['buy-pva-gmail-accounts', 'Buy PVA Gmail Accounts'],
+                ['buy-aged-gmail-accounts-for-google-ads', 'Aged Gmail For Google Ads'],
+                ['buy-new-github-accounts', 'Buy New GitHub Accounts'],
+                ['buy-aged-github-accounts', 'Buy Aged GitHub Accounts'],
+                ['buy-github-account-with-commits', 'GitHub with Commits'],
+                ['buy-github-account-with-followers', 'GitHub with Followers'],
+              ].map(([slug, label]) => (
+                <li key={slug}>
+                  <a
+                    href={`/service/${slug}`}
+                    onClick={(e) => {
+                      if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                        e.preventDefault();
+                        onSelectService(slug);
+                      }
+                    }}
+                    className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer inline-block"
+                  >
+                    {label}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
 
           {/* Column 3: Banks, Social & Numbers */}
           <div className="space-y-3">
-            <h4
-              onClick={() => onSelectCategory('bank')}
-              className="text-sm font-bold text-slate-900 uppercase tracking-wider cursor-pointer hover:text-indigo-600 transition-colors flex items-center gap-1.5"
-            >
-              <BrandIcon name="paypal" className="w-4 h-4" />
-              <span>Banks &amp; Social</span>
+            <h4 className="text-sm font-bold text-slate-900 uppercase tracking-wider">
+              <a
+                href="/category/bank"
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    onSelectCategory('bank');
+                  }
+                }}
+                className="hover:text-indigo-600 transition-colors flex items-center gap-1.5"
+              >
+                <BrandIcon name="paypal" className="w-4 h-4" />
+                <span>Banks &amp; Social</span>
+              </a>
             </h4>
             <ul className="space-y-2 text-xs font-medium">
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-verified-paypal-account')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Verified PayPal (Personal/Biz)
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-verified-cash-app-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Verified Cash App BTC
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-verified-chase-bank-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Verified Chase Bank
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-google-voice-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Google Voice Numbers
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-outlook-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Microsoft Outlook Bulk
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-facebook-accounts')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  Facebook Marketplace Accounts
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => onSelectService('buy-whatsapp-account-numbers')}
-                  className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer"
-                >
-                  WhatsApp Number Accounts
-                </button>
-              </li>
+              {[
+                ['buy-verified-paypal-account', 'Verified PayPal (Personal/Biz)'],
+                ['buy-verified-cash-app-accounts', 'Verified Cash App BTC'],
+                ['buy-verified-chase-bank-accounts', 'Verified Chase Bank'],
+                ['buy-google-voice-accounts', 'Google Voice Numbers'],
+                ['buy-outlook-accounts', 'Microsoft Outlook Bulk'],
+                ['buy-facebook-accounts', 'Facebook Marketplace Accounts'],
+                ['buy-whatsapp-account-numbers', 'WhatsApp Number Accounts'],
+              ].map(([slug, label]) => (
+                <li key={slug}>
+                  <a
+                    href={`/service/${slug}`}
+                    onClick={(e) => {
+                      if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                        e.preventDefault();
+                        onSelectService(slug);
+                      }
+                    }}
+                    className="text-slate-600 hover:text-indigo-600 transition-colors text-left cursor-pointer inline-block"
+                  >
+                    {label}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

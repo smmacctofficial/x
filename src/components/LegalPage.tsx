@@ -34,7 +34,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
       title: 'Privacy Policy & Data Protection',
       seoTitle: 'Privacy Policy | BuyMailAccounts.com Data Security & GDPR Compliance',
       description: 'Review the BuyMailAccounts.com privacy policy. Learn how we handle customer data, zero-logging crypto transactions, and user privacy protection.',
-      canonicalUrl: 'https://buymailaccounts.com/#privacy-policy',
+      canonicalUrl: 'https://buymailaccounts.com/privacy-policy',
       content: (
         <div className="space-y-6 text-slate-700 text-sm leading-relaxed">
           <p>
@@ -87,7 +87,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
       title: 'Terms of Service & Acceptable Use Policy',
       seoTitle: 'Terms of Service | BuyMailAccounts.com User Agreement',
       description: 'Read the official Terms of Service for BuyMailAccounts.com. Understand buyer obligations, acceptable use guidelines, delivery timelines, and liability limitations.',
-      canonicalUrl: 'https://buymailaccounts.com/#terms',
+      canonicalUrl: 'https://buymailaccounts.com/terms',
       content: (
         <div className="space-y-6 text-slate-700 text-sm leading-relaxed">
           <p>
@@ -128,7 +128,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({
       title: '48-Hour Replacement & Refund Policy',
       seoTitle: '48-Hour Replacement Guarantee & Refund Policy | BuyMailAccounts.com',
       description: 'Comprehensive 48-Hour Replacement Guarantee policy at BuyMailAccounts.com. Fast replacement for invalid credentials or login discrepancies.',
-      canonicalUrl: 'https://buymailaccounts.com/#refund-policy',
+      canonicalUrl: 'https://buymailaccounts.com/refund-policy',
       content: (
         <div className="space-y-6 text-slate-700 text-sm leading-relaxed">
           <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-start gap-3">

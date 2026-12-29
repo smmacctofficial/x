@@ -313,26 +313,48 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 flex flex-col justify-between selection:bg-indigo-500 selection:text-white font-sans antialiased">
-      {/* Dynamic SEO Meta for Homepage */}
-      {activePage === 'catalog' && (
-        <SeoHead
-          title="BuyMailAccounts.com | Buy Verified USA Gmail, GitHub & Bank Accounts (2026)"
-          description="Buy 100% verified USA Gmail accounts (PVA & Aged), developer GitHub profiles with commit history, verified PayPal/banking gateways, and Outlook in bulk. Instant delivery with 48-hour warranty."
-          canonicalUrl="https://buymailaccounts.com/"
-          keywords={[
-            'buy gmail accounts',
-            'buy usa gmail accounts',
-            'buy pva gmail',
-            'buy aged gmail',
-            'buy github account with commits',
-            'buy verified paypal account',
-            'buy cash app accounts',
-            'buy outlook accounts bulk',
-            'buy google voice accounts'
-          ]}
-          schemaJson={rootSchema}
-        />
-      )}
+      {/* Dynamic SEO Meta for Homepage & Category Hub Pages */}
+      {activePage === 'catalog' && (() => {
+        const activeCatMeta = activeCategory !== 'all'
+          ? CATEGORIES_META.find((c) => c.id === activeCategory)
+          : undefined;
+        const pageTitle = activeCatMeta
+          ? `${activeCatMeta.name} | Verified Accounts & Instant Delivery | BuyMailAccounts.com`
+          : 'BuyMailAccounts.com | Buy Verified USA Gmail, GitHub & Bank Accounts (2026)';
+        const pageDescription = activeCatMeta
+          ? `${activeCatMeta.description}. Browse ${activeCatMeta.count} verified packages with 48-hour replacement warranty, instant delivery, and 24/7 support.`
+          : 'Buy 100% verified USA Gmail accounts (PVA & Aged), developer GitHub profiles with commit history, verified PayPal/banking gateways, and Outlook in bulk. Instant delivery with 48-hour warranty.';
+        const canonicalUrl = activeCatMeta
+          ? `https://buymailaccounts.com/category/${activeCategory}`
+          : 'https://buymailaccounts.com/';
+        const keywords = activeCatMeta
+          ? [
+              `buy ${activeCategory} accounts`,
+              activeCatMeta.name.toLowerCase(),
+              `verified ${activeCategory} accounts`,
+              'buymailaccounts'
+            ]
+          : [
+              'buy gmail accounts',
+              'buy usa gmail accounts',
+              'buy pva gmail',
+              'buy aged gmail',
+              'buy github account with commits',
+              'buy verified paypal account',
+              'buy cash app accounts',
+              'buy outlook accounts bulk',
+              'buy google voice accounts'
+            ];
+        return (
+          <SeoHead
+            title={pageTitle}
+            description={pageDescription}
+            canonicalUrl={canonicalUrl}
+            keywords={keywords}
+            schemaJson={rootSchema}
+          />
+        );
+      })()}
 
       {/* Top Navbar */}
       <Navbar

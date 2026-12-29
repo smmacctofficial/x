@@ -44,7 +44,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigateToFaq, onNav
     '@type': 'ContactPage',
     name: 'Contact Customer Support | BuyMailAccounts.com',
     description: 'Get in touch with BuyMailAccounts.com 24/7 customer support via Telegram, WhatsApp, or email for instant orders and replacement requests.',
-    url: 'https://buymailaccounts.com/#contact',
+    url: 'https://buymailaccounts.com/contact',
     mainEntity: {
       '@type': 'Organization',
       name: 'BuyMailAccounts.com',
@@ -66,8 +66,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigateToFaq, onNav
     <div className="min-h-screen bg-slate-50/50 text-slate-900 pb-20">
       <SeoHead
         title="Contact Us & 24/7 Support Desk | BuyMailAccounts.com"
-        description="Need assistance, custom bulk quote, or replacement warranty support? Contact BuyMailAccounts.com 24/7 via Telegram @SmmAcct or WhatsApp +1 (312) 678-0720."
-        canonicalUrl="https://buymailaccounts.com/#contact"
+        description="Need assistance, custom bulk quote, or replacement warranty support? Contact BuyMailAccounts.com 24/7 via Telegram @SmmAcct or WhatsApp +1 (413) 490-6194."
+        canonicalUrl="https://buymailaccounts.com/contact"
         keywords={[
           'contact buymailaccounts',
           'buymailaccounts telegram',
