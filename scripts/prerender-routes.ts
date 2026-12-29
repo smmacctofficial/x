@@ -916,7 +916,11 @@ function injectRouteIntoTemplate(template: string, route: RouteEntry): string {
     `<meta name="twitter:description" content="${descEsc}" />`
   );
 
-  // Inject JSON-LD schema with the same id used by SeoHead.tsx so React manages updates cleanly
+  // Replace or inject JSON-LD schema with the same id used by SeoHead.tsx so React manages updates cleanly
+  html = html.replace(
+    /\s*<script\s+id="dynamic-jsonld-schema"[^>]*>[\s\S]*?<\/script>/gi,
+    ''
+  );
   const schemaTag = `    <script id="dynamic-jsonld-schema" type="application/ld+json">${safeJsonLd(route.schemaJson)}</script>\n  </head>`;
   html = html.replace(/<\/head>/i, schemaTag);
 
