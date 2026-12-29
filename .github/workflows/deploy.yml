@@ -12,6 +12,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 # Allow only one concurrent deployment
 concurrency:
@@ -41,16 +42,42 @@ jobs:
             npm install --no-audit --no-fund
           fi
 
-      - name: Build project
+      - name: Build project and prerender SEO routes
         run: npm run build
 
       - name: Ensure GitHub Pages static files exist in dist
         run: |
           echo "buymailaccounts.com" > dist/CNAME
           touch dist/.nojekyll
+          test -f dist/index.html
           test -f dist/sitemap.xml
+          test -f dist/robots.txt
+          test -f dist/favicon.svg
           test -f dist/service/buy-usa-gmail-accounts.html
           test -f dist/service/buy-usa-gmail-accounts/index.html
+          # Verify dist/index.html references compiled JS bundle, never /src/main.tsx
+          ! grep -q "/src/main.tsx" dist/index.html
+          grep -q "/assets/index-" dist/index.html
+
+      - name: Wait for legacy pages-build-deployment to finish (prevent overwrite)
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "Checking if legacy pages-build-deployment is running for SHA ${{ github.sha }}..."
+          # Give GitHub a few seconds to register the legacy dynamic workflow if enabled
+          sleep 15
+          for i in $(seq 1 24); do
+            STATUS=$(gh api "repos/${{ github.repository }}/actions/runs?head_sha=${{ github.sha }}&per_page=30" \
+              --jq '[.workflow_runs[] | select(((.name // "") | ascii_downcase | test("pages[- ]build[- ]deployment")) or ((.path // "") | test("pages-build-deployment")))] | map(.status) | map(select(. == "queued" or . == "in_progress" or . == "waiting")) | length' 2>/dev/null || echo "0")
+            echo "Check $i: active legacy runs = $STATUS"
+            if [ "$STATUS" = "0" ]; then
+              echo "No active legacy pages-build-deployment runs. Proceeding to deploy dist/."
+              break
+            fi
+            sleep 10
+          done
+          sleep 5
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
